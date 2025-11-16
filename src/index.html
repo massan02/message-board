@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Message Board</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- ログイン画面 -->
+    <div id="login-screen" class="screen">
+      <div class="container">
+        <h1>Message Board</h1>
+        <div class="form-group">
+          <label for="login-input">ログイン名：</label>
+          <input
+            type="text"
+            id="login-input"
+            placeholder="ユーザー名を入力"
+            autocomplete="off"
+          >
+        </div>
+        <button id="login-button" class="btn btn-primary">ログイン</button>
+        <div id="login-error" class="error-message"></div>
+      </div>
+    </div>
+
+    <!-- メッセージボード画面 -->
+    <div id="message-board-screen" class="screen hidden">
+      <div class="container">
+        <div class="header">
+          <h1>Message Board</h1>
+          <div id="user-display" class="user-display">
+            ユーザー: <span id="current-user"></span>
+          </div>
+        </div>
+
+        <div class="message-input-section">
+          <div class="form-group">
+            <label for="message-input">メッセージ：</label>
+            <input
+              type="text"
+              id="message-input"
+              placeholder="メッセージを入力"
+              autocomplete="off"
+            >
+          </div>
+          <button id="send-button" class="btn btn-primary">投稿</button>
+          <div id="message-error" class="error-message"></div>
+        </div>
+
+        <div class="message-list-section">
+          <div id="message-list" class="message-list"></div>
+          <div id="message-limit-info" class="limit-info hidden">
+            ※メッセージは最大10個まで保管されます
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="storage.js"></script>
+  <script src="models.js"></script>
+  <script src="ui.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

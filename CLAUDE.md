@@ -155,3 +155,4 @@ npx http-server src         # 簡易開発サーバー起動（http://localhost:
 - storage.js のテスト：localStorage をモック化（jest.mock またはクラス継承）
 - ui.js のテスト：JSDOM で実際の DOM を操作
 - app.js のテスト：models と ui の統合動作を確認
+- 簡潔に回答すること
